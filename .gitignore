@@ -1,0 +1,33 @@
+# Secrets — never commit
+.env
+*.env
+credentials*
+*.pem
+
+# Copyrighted / proprietary data (Natural Medicines DB) — do NOT publish
+Data/NatMedData/
+Data/NatMedOtherNames/
+
+# Open corpus (Wikipedia + PubMed) IS redistributable — allow documents.json,
+# but keep large regenerable index binaries out of git.
+Data/CorpusData/*
+!Data/CorpusData/
+!Data/CorpusData/documents.json
+*.faiss
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
